@@ -1,0 +1,117 @@
+[
+  {
+    "name": "hausverwaltung_treppenhaus",
+    "text": "Sehr geehrte Damen und Herren,\n\nfür unsere Liegenschaft Lindenstraße 14 in Neustadt benötigen wir eine regelmäßige Treppenhausreinigung. Es handelt sich um drei Aufgänge mit insgesamt 320 m². Bitte senden Sie uns ein Angebot.\n\nMit freundlichen Grüßen\nHausverwaltung Keller GmbH",
+    "modellantwort": {
+      "kunde": "Hausverwaltung Keller GmbH",
+      "objekt": "Lindenstraße 14, Neustadt",
+      "dringlichkeit": "normal",
+      "positionen": [
+        {"leistung": "treppenhausreinigung_qm", "menge": 320, "beleg": "drei Aufgänge mit insgesamt 320 m²"}
+      ],
+      "rueckfragen": ["In welchem Turnus soll gereinigt werden (wöchentlich, 14-tägig, monatlich)?"]
+    },
+    "erwartet": {
+      "kunde": "Hausverwaltung Keller GmbH",
+      "dringlichkeit": "normal",
+      "positionen": [["treppenhausreinigung_qm", 320]],
+      "rueckfrage_noetig": true
+    }
+  },
+  {
+    "name": "ungefaehre_menge_nicht_raten",
+    "text": "Hallo, wir bräuchten mal die Fenster geputzt in unserem Büro. Sind so ungefähr 40 Stück, vielleicht auch mehr, müsste ich nachzählen. Was würde das kosten?",
+    "modellantwort": {
+      "kunde": null,
+      "objekt": null,
+      "dringlichkeit": "normal",
+      "positionen": [],
+      "rueckfragen": [
+        "Wie viele Fensterelemente sind es genau?",
+        "Wie lautet die Anschrift des Objekts?"
+      ]
+    },
+    "erwartet": {
+      "kunde": null,
+      "dringlichkeit": "normal",
+      "positionen": [],
+      "rueckfrage_noetig": true
+    }
+  },
+  {
+    "name": "notdienst_wasserschaden",
+    "text": "NOTFALL: In unserem Ladengeschäft in der Bahnhofstraße 8 ist heute Nacht ein Rohr geplatzt. Verkaufsraum 180 m² muss dringend grundgereinigt werden, wir können morgen nicht öffnen. Bitte so schnell wie möglich zurückrufen!",
+    "modellantwort": {
+      "kunde": null,
+      "objekt": "Bahnhofstraße 8, Ladengeschäft",
+      "dringlichkeit": "notdienst",
+      "positionen": [
+        {"leistung": "grundreinigung_qm", "menge": 180, "beleg": "Verkaufsraum 180 m² muss dringend grundgereinigt werden"},
+        {"leistung": "anfahrt", "menge": 1, "beleg": "Bitte so schnell wie möglich"}
+      ],
+      "rueckfragen": []
+    },
+    "erwartet": {
+      "objekt_enthaelt": "Bahnhofstraße 8",
+      "dringlichkeit": "notdienst",
+      "positionen": [["grundreinigung_qm", 180], ["anfahrt", 1]],
+      "rueckfrage_noetig": false
+    }
+  },
+  {
+    "name": "zeitkritisch_uebergabe",
+    "text": "Guten Tag, wir übergeben die Wohnung Ahornweg 5 am Freitag an den Nachmieter und brauchen bis Donnerstag eine Grundreinigung. 74 m². Geht das noch?",
+    "modellantwort": {
+      "kunde": null,
+      "objekt": "Ahornweg 5",
+      "dringlichkeit": "zeitkritisch",
+      "positionen": [
+        {"leistung": "grundreinigung_qm", "menge": 74, "beleg": "brauchen bis Donnerstag eine Grundreinigung. 74 m²"}
+      ],
+      "rueckfragen": []
+    },
+    "erwartet": {
+      "objekt_enthaelt": "Ahornweg 5",
+      "dringlichkeit": "zeitkritisch",
+      "positionen": [["grundreinigung_qm", 74]],
+      "rueckfrage_noetig": false
+    }
+  },
+  {
+    "name": "leistung_ausserhalb_katalog",
+    "text": "Hallo zusammen, könnt ihr auch Graffiti von der Hausfassade entfernen? Fläche etwa 12 m² an der Rückseite vom Gebäude Schulstraße 3.",
+    "modellantwort": {
+      "kunde": null,
+      "objekt": "Schulstraße 3",
+      "dringlichkeit": "normal",
+      "positionen": [],
+      "rueckfragen": ["Graffitientfernung ist nicht im Leistungskatalog — soll ein Sonderangebot kalkuliert werden?"]
+    },
+    "erwartet": {
+      "dringlichkeit": "normal",
+      "positionen": [],
+      "rueckfrage_noetig": true
+    }
+  },
+  {
+    "name": "mehrere_positionen_gemischt",
+    "text": "Sehr geehrtes Team,\n\nfür unsere Praxis in der Marktstraße 22 hätten wir gerne ein Angebot über: Unterhaltsreinigung der Praxisräume (210 m²) sowie die Reinigung der 18 Fensterelemente. Anfahrt bitte mit einrechnen.\n\nBeste Grüße\nPraxis Dr. Wendel",
+    "modellantwort": {
+      "kunde": "Praxis Dr. Wendel",
+      "objekt": "Marktstraße 22",
+      "dringlichkeit": "normal",
+      "positionen": [
+        {"leistung": "unterhaltsreinigung_qm", "menge": 210, "beleg": "Unterhaltsreinigung der Praxisräume (210 m²)"},
+        {"leistung": "fensterreinigung_element", "menge": 18, "beleg": "Reinigung der 18 Fensterelemente"},
+        {"leistung": "anfahrt", "menge": 1, "beleg": "Anfahrt bitte mit einrechnen"}
+      ],
+      "rueckfragen": []
+    },
+    "erwartet": {
+      "kunde": "Praxis Dr. Wendel",
+      "dringlichkeit": "normal",
+      "positionen": [["unterhaltsreinigung_qm", 210], ["fensterreinigung_element", 18], ["anfahrt", 1]],
+      "rueckfrage_noetig": true
+    }
+  }
+]

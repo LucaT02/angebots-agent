@@ -1,0 +1,18 @@
+[project]
+name = "angebots-agent"
+version = "0.1.0"
+description = "Extraktion von Kundenanfragen mit Claude, Angebotskalkulation und Eval-Suite — Versand nur mit Freigabe."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic>=0.40"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
